@@ -4,7 +4,7 @@
    ============================================================ */
 
 // Country code + number, digits only (no spaces, no +)
-export const WHATSAPP_NUMBER = "919876543210";
+export const WHATSAPP_NUMBER = "918437261519";
 
 export const SITE = {
   name: "Press N Slay",
